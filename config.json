@@ -1,0 +1,12 @@
+{
+    "time": 30000,
+    "time2": 30000,
+    "footer": "Par Ezeril",
+    "color": "#000000",
+    "banner": [
+        "ID_DU_SALON_BANNIERE_ICI"
+    ],
+    "pfp": [
+        "ID_DU_SALON_AVATAR_ICI"
+    ]
+}
